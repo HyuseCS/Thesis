@@ -93,9 +93,9 @@ Source: `prototype@6160eab:coach_report/coach_summary.json` and `coach_report.tx
 - The optimized lap does not depend on the driver. Only the reference lap does. A start from the driver's own laps was tested and dropped: on D_071, 0 of 30 runs met the constraints in 200 generations, because only 2 of 238 test laps satisfy S + C = 0 (`prototype@f63d35e:README.md`, coach section 4).
 - The advice is judged by the surrogate only and has not been driven in ACC (`prototype@f63d35e:README.md`).
 
-## 4. Where AGENTS.md §0 disagrees with main.tex and the prototype
+## 4. Where AGENTS.md §0 disagreed with main.tex and the prototype
 
-§0 is the 2026-10-24 state. `main.tex` is now the source of truth for finished text (§0 Repos).
+The table shows the 2026-10-24 state of §0. On 2026-12-15 §0 was synced with `main.tex` for the first five rows. The input-file row is still open.
 
 | Item | AGENTS.md §0 | `thesis-paper@c8047dd:main.tex` | Prototype |
 | :--- | :--- | :--- | :--- |
