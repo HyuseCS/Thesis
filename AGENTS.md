@@ -10,7 +10,7 @@ Read [[GOAL]] before doing anything else. It is the anchor. Every action must tr
 
 ## 0. Settled Decisions (read first; these override older notes in this vault)
 
-Status as of 2026-10-24 (synced with the Google Doc; snapshot `08_Project_Files/Thesis_TODOs_Doc_2026-10-24.md`). Where `GOAL.md`, `05_Living_Outline/` or older notes disagree, this section wins. The Google Doc "Thesis TODOs" is the source of truth for written thesis text, but only its tabs "refined methodology", "literature review" and "for consultation #2"; ignore the other tabs. Do not contradict those three tabs.
+Status as of 2026-10-24 (synced with the Google Doc; snapshot `08_Project_Files/Thesis_TODOs_Doc_2026-10-24.md`). Where `GOAL.md`, `05_Living_Outline/` or older notes disagree, this section wins. The `thesis-paper` repo (`main.tex`) is the source of truth for finished thesis text. The Google Doc "Thesis TODOs" is the drafting space, but only its tabs "refined methodology", "literature review" and "for consultation #2"; ignore the other tabs. Where `main.tex` and those tabs disagree, `main.tex` wins.
 
 **Title**
 - *Extending an ML-EA Framework with a Microsector-Chained Surrogate Model for Sim Racing Performance Optimization* (Google Doc, tab "for consultation #2").
@@ -52,6 +52,13 @@ Status as of 2026-10-24 (synced with the Google Doc; snapshot `08_Project_Files/
 - No AI attribution anywhere: no `Co-Authored-By` trailers, no session links, no "Generated with ..." lines in commits, PR descriptions or files.
 
 The methodology, literature review, research gap, reviewer notes, todos and references live in `08_Project_Files/` (mirrored from the project's shared folder).
+
+**Repos**
+- This vault (`HyuseCS/Thesis`) holds the raw material: papers, source notes, synthesis, decisions and drafts.
+- `seodowa/thesis-paper`, cloned at `~/Desktop/4th Year/thesis-paper`, holds the finished paper (`main.tex`, `thesis_references.bib`, figures).
+- `seodowa/simracing-perf-optimization-extended-ml-ea`, cloned at `~/Desktop/4th Year/simracing-perf-optimization-extended-ml-ea`, holds the prototype code and its run outputs.
+- `08_Project_Files/` holds raw drafts. For the final version of any section, read `thesis-paper/main.tex`.
+- Do not copy code or paper text into the vault. Cite it as `<repo>@<short-commit>:<path>`, for example `prototype@f63d35e:step4_surrogate.py` or `thesis-paper@c8047dd:main.tex, Sec. B.1`.
 
 ---
 
